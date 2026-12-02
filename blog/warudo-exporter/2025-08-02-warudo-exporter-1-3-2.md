@@ -14,4 +14,4 @@ To update, delete the `Assets/Pumkin` folder. If you already imported the Warudo
 ⚠️ **Note** ⚠️
 The exporter will now import itself into the `Packages` folder so it will end up in `<your project>/Packages/io.github.rurre.warudo-exporter/` . In the future, this folder will be the one you'll have to remove when updating. You can however, remove this with the Unity Package Manager by going to `Window` > `Package Manager` and removing `Pumkin's Warudo Exporter` from there.
 
-<!-- truncate -->
+{/* truncate */}

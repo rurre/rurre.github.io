@@ -8,4 +8,4 @@ tags: [vrchat, unity, tool]
 ## Auto Accept Copyright Dialog
 - Fixed patch not enabling itself after Unity restart.
 
-<!-- truncate -->
+{/* truncate */}

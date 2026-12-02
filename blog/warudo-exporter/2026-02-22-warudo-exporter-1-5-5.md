@@ -15,4 +15,4 @@ Either delete the `<your project>/Packages/io.github.rurre.warudo-exporter/` fol
 If you already imported the Warudo SDK, also delete `<your project>/Assets/Warudo`, `<your project>/Assets/Warudo SDK` and `<your project>/Assets/Packages` folders.
 If updating from a super old version, also delete the `<your project>/Assets/Pumkin/` folder, if it exists. 
 Finally, import the new Unity Package.
-<!-- truncate -->
+{/* truncate */}

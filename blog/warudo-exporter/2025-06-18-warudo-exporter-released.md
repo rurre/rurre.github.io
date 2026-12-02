@@ -11,4 +11,4 @@ I'll be supporting it for a while, as there's still a bunch of stuff to do, so s
 
 Check out the [documentation](/docs/warudo-exporter/) for more info!
 
-<!-- truncate -->
+{/* truncate */}

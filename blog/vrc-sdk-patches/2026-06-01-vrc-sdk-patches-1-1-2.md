@@ -8,4 +8,4 @@ tags: [vrchat, unity, tool]
 ## Auto Accept Copyright Dialog
 - Updated copyright agreement text.
 
-<!-- truncate -->
+{/* truncate */}

@@ -23,4 +23,4 @@ If you already imported the Warudo SDK, also delete `<your project>/Assets/Warud
 If updating from a super old version, also delete the `<your project>/Assets/Pumkin/` folder, if it exists. 
 Finally, import the new Unity Package.
 
-<!-- truncate -->
+{/* truncate */}

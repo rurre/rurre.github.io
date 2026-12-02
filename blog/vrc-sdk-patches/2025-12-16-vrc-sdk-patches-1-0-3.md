@@ -8,4 +8,4 @@ tags: [vrchat, unity, tool]
 ## Anonymize Avatar Name
 - Made list of possible names reoderable.
 
-<!-- truncate -->
+{/* truncate */}

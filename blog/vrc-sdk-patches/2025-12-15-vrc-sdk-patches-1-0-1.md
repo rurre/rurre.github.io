@@ -8,4 +8,4 @@ tags: [vrchat, unity, tool]
 ## General
 - Fixed VRC SDK dependency being outdated.
 
-<!-- truncate -->
+{/* truncate */}

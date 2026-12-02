@@ -11,4 +11,4 @@ tags: [vrchat, unity, tool]
 ## Auto Accept Copyright Dialog
 - Updated copyright agreement popup.
 
-<!-- truncate -->
+{/* truncate */}

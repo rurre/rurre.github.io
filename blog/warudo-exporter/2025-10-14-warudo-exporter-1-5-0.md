@@ -14,4 +14,4 @@ If you would like to use the old way of doing this (for whatever reason) you can
 ### Known Issues:
 - Shaders don't export correctly, with shaders like `Standard` missing stuff like emissions and normal maps, as well as not shadows. I'm looking into a potential workaround.
 
-<!-- truncate -->
+{/* truncate */}

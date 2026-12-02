@@ -20,4 +20,4 @@ Uh, no, not yet! I felt like I couldn't keep putting new features behind 1.5.x, 
 ### Known Issues:
 - Exporter might not install if Magica Cloth 2 is missing. Will next update!
 - Shaders still don't export correctly, with shaders missing keywords-related features (stuff like emissions and normal maps in Standard shader [standard has been fixed this udpate tho!]), as well as not casting shadows. I'm working on a fix that will release in v1.6.0. Thank you for your patience!
-<!-- truncate -->
+{/* truncate */}

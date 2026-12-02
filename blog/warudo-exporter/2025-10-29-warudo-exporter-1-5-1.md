@@ -11,4 +11,4 @@ tags: [warudo, vrchat, unity, tool]
 ### Known Issues:
 - Shaders still don't export correctly, with shaders like `Standard` missing stuff like emissions and normal maps, as well as not shadows. I'm working on a fix that will release in v1.6.0. Thank you for your patience!
 
-<!-- truncate -->
+{/* truncate */}

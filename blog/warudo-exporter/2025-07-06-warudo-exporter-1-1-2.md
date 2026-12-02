@@ -11,4 +11,4 @@ tags: [warudo, vrchat, unity, tool]
 
 To update delete the `Assets/Pumkin` folder. If you already imported the Warudo SDK, also delete the `Assets/Warudo`, `Assets/Warudo SDK` and `Assets/Packages` folders. Then import the new Unity Package.
 
-<!-- truncate -->
+{/* truncate */}

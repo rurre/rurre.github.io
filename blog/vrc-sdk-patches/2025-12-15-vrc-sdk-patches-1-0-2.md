@@ -8,4 +8,4 @@ tags: [vrchat, unity, tool]
 ## Anonymize Avatar Name
 - Sanitize avatar names before saving them. This replaces all illegal path characters (from `Path.GetIllegalPathCharacters()`) with underscores.
 
-<!-- truncate -->
+{/* truncate */}

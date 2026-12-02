@@ -8,4 +8,4 @@ tags: [vrchat, unity, tool]
 ## Anonymize Avatar Name
 - Fixed closing Unity not saving settings if the settings window was left open.
 
-<!-- truncate -->
+{/* truncate */}
